@@ -1,0 +1,155 @@
+LabFlow Backup Starting...
+
+Downloading from http://172.1.2.191/api/backup...
+OK: saved as labflow-20260415-0100.json
+
+Done. Location: C:\dev\lab_handover\backup-local\copies
+계속하려면 아무 키나 누르십시오 . . . LabFlow Backup Starting...
+
+Downloading from http://172.1.2.191/api/backup...
+OK: saved as labflow-20260416-0100.json
+
+Done. Location: C:\dev\lab_handover\backup-local\copies
+계속하려면 아무 키나 누르십시오 . . . LabFlow Backup Starting...
+
+Downloading from http://172.1.2.191/api/backup...
+Invoke-WebRequest : 'C:\dev\lab_handover\backup-local\copies\labflow-20260417-0100.json' 파일은 다른 프로세스에서 사용 
+중이므로 프로세스에서 액세스할 수 없습니다.
+위치 줄:1 문자:1
++ Invoke-WebRequest -Uri 'http://172.1.2.191/api/backup' -OutFile 'C:\d ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Invoke-WebRequest], IOException
+    + FullyQualifiedErrorId : System.IO.IOException,Microsoft.PowerShell.Commands.InvokeWebRequestCommand
+ 
+OK: saved as labflow-20260417-0100.json
+
+Done. Location: C:\dev\lab_handover\backup-local\copies
+계속하려면 아무 키나 누르십시오 . . . LabFlow Backup Starting...
+
+Downloading from http://172.1.2.191/api/backup...
+Invoke-WebRequest : 'C:\dev\lab_handover\backup-local\copies\labflow-20260421-0100.json' 파일은 다른 프로세스에서 사용 
+중이므로 프로세스에서 액세스할 수 없습니다.
+위치 줄:1 문자:1
++ Invoke-WebRequest -Uri 'http://172.1.2.191/api/backup' -OutFile 'C:\d ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Invoke-WebRequest], IOException
+    + FullyQualifiedErrorId : System.IO.IOException,Microsoft.PowerShell.Commands.InvokeWebRequestCommand
+ 
+OK: saved as labflow-20260421-0100.json
+
+Done. Location: C:\dev\lab_handover\backup-local\copies
+계속하려면 아무 키나 누르십시오 . . . LabFlow Backup Starting...
+
+Downloading from http://172.1.2.191/api/backup...
+Invoke-WebRequest : 'C:\dev\lab_handover\backup-local\copies\labflow-20260422-0100.json' 파일은 다른 프로세스에서 사용 
+중이므로 프로세스에서 액세스할 수 없습니다.
+위치 줄:1 문자:1
++ Invoke-WebRequest -Uri 'http://172.1.2.191/api/backup' -OutFile 'C:\d ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Invoke-WebRequest], IOException
+    + FullyQualifiedErrorId : System.IO.IOException,Microsoft.PowerShell.Commands.InvokeWebRequestCommand
+ 
+OK: saved as labflow-20260422-0100.json
+
+Done. Location: C:\dev\lab_handover\backup-local\copies
+계속하려면 아무 키나 누르십시오 . . . LabFlow Backup Starting...
+
+Downloading from http://172.1.2.191/api/backup...
+Invoke-WebRequest : 'C:\dev\lab_handover\backup-local\copies\labflow-20260423-0100.json' 파일은 다른 프로세스에서 사용 
+중이므로 프로세스에서 액세스할 수 없습니다.
+위치 줄:1 문자:1
++ Invoke-WebRequest -Uri 'http://172.1.2.191/api/backup' -OutFile 'C:\d ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Invoke-WebRequest], IOException
+    + FullyQualifiedErrorId : System.IO.IOException,Microsoft.PowerShell.Commands.InvokeWebRequestCommand
+ 
+OK: saved as labflow-20260423-0100.json
+
+Done. Location: C:\dev\lab_handover\backup-local\copies
+계속하려면 아무 키나 누르십시오 . . . LabFlow Backup Starting...
+
+Downloading from http://172.1.2.191/api/backup...
+OK: saved as labflow-20260426-0100.json
+
+Done. Location: C:\dev\lab_handover\backup-local\copies
+계속하려면 아무 키나 누르십시오 . . . LabFlow Backup Starting...
+
+Downloading from http://172.1.2.191/api/backup...
+Invoke-WebRequest : 'C:\dev\lab_handover\backup-local\copies\labflow-20260430-0100.json' 파일은 다른 프로세스에서 사용 
+중이므로 프로세스에서 액세스할 수 없습니다.
+위치 줄:1 문자:1
++ Invoke-WebRequest -Uri 'http://172.1.2.191/api/backup' -OutFile 'C:\d ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Invoke-WebRequest], IOException
+    + FullyQualifiedErrorId : System.IO.IOException,Microsoft.PowerShell.Commands.InvokeWebRequestCommand
+ 
+OK: saved as labflow-20260430-0100.json
+
+Done. Location: C:\dev\lab_handover\backup-local\copies
+계속하려면 아무 키나 누르십시오 . . . LabFlow Backup Starting...
+
+Downloading from http://172.1.2.191/api/backup...
+OK: saved as labflow-20260507-0100.json
+
+Done. Location: C:\dev\lab_handover\backup-local\copies
+계속하려면 아무 키나 누르십시오 . . . LabFlow Backup Starting...
+
+Downloading from http://172.1.2.191/api/backup...
+Invoke-WebRequest : 'C:\dev\lab_handover\backup-local\copies\labflow-20260512-0100.json' 파일은 다른 프로세스에서 사용 
+중이므로 프로세스에서 액세스할 수 없습니다.
+위치 줄:1 문자:1
++ Invoke-WebRequest -Uri 'http://172.1.2.191/api/backup' -OutFile 'C:\d ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Invoke-WebRequest], IOException
+    + FullyQualifiedErrorId : System.IO.IOException,Microsoft.PowerShell.Commands.InvokeWebRequestCommand
+ 
+OK: saved as labflow-20260512-0100.json
+
+Done. Location: C:\dev\lab_handover\backup-local\copies
+계속하려면 아무 키나 누르십시오 . . . LabFlow Backup Starting...
+
+Downloading from http://172.1.2.191/api/backup...
+OK: saved as labflow-20260514-0100.json
+
+Done. Location: C:\dev\lab_handover\backup-local\copies
+계속하려면 아무 키나 누르십시오 . . . LabFlow Backup Starting...
+
+Downloading from http://172.1.2.191/api/backup...
+Invoke-WebRequest : 'C:\dev\lab_handover\backup-local\copies\labflow-20260515-0100.json' 파일은 다른 프로세스에서 사용 
+중이므로 프로세스에서 액세스할 수 없습니다.
+위치 줄:1 문자:1
++ Invoke-WebRequest -Uri 'http://172.1.2.191/api/backup' -OutFile 'C:\d ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Invoke-WebRequest], IOException
+    + FullyQualifiedErrorId : System.IO.IOException,Microsoft.PowerShell.Commands.InvokeWebRequestCommand
+ 
+OK: saved as labflow-20260515-0100.json
+
+Done. Location: C:\dev\lab_handover\backup-local\copies
+계속하려면 아무 키나 누르십시오 . . . LabFlow Backup Starting...
+
+Downloading from http://172.1.2.191/api/backup...
+OK: saved as labflow-20260521-0100.json
+
+Done. Location: C:\dev\lab_handover\backup-local\copies
+계속하려면 아무 키나 누르십시오 . . . LabFlow Backup Starting...
+
+Downloading from http://172.1.2.191/api/backup...
+Invoke-WebRequest : 'C:\dev\lab_handover\backup-local\copies\labflow-20260522-0100.json' 파일은 다른 프로세스에서 사용 
+중이므로 프로세스에서 액세스할 수 없습니다.
+위치 줄:1 문자:1
++ Invoke-WebRequest -Uri 'http://172.1.2.191/api/backup' -OutFile 'C:\d ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Invoke-WebRequest], IOException
+    + FullyQualifiedErrorId : System.IO.IOException,Microsoft.PowerShell.Commands.InvokeWebRequestCommand
+ 
+OK: saved as labflow-20260522-0100.json
+
+Done. Location: C:\dev\lab_handover\backup-local\copies
+계속하려면 아무 키나 누르십시오 . . . LabFlow Backup Starting...
+
+Downloading from http://172.1.2.191/api/backup...
+OK: saved as labflow-20260527-0100.json
+
+Done. Location: C:\dev\lab_handover\backup-local\copies
+계속하려면 아무 키나 누르십시오 . . . 
